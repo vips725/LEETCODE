@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0383-ransom-note](https://github.com/vips725/LEETCODE/tree/master/0383-ransom-note) |
 | [0424-longest-repeating-character-replacement](https://github.com/vips725/LEETCODE/tree/master/0424-longest-repeating-character-replacement) |
 | [0520-detect-capital](https://github.com/vips725/LEETCODE/tree/master/0520-detect-capital) |
+| [0564-find-the-closest-palindrome](https://github.com/vips725/LEETCODE/tree/master/0564-find-the-closest-palindrome) |
 | [0692-top-k-frequent-words](https://github.com/vips725/LEETCODE/tree/master/0692-top-k-frequent-words) |
 | [0844-backspace-string-compare](https://github.com/vips725/LEETCODE/tree/master/0844-backspace-string-compare) |
 | [0856-score-of-parentheses](https://github.com/vips725/LEETCODE/tree/master/0856-score-of-parentheses) |
@@ -242,6 +243,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0062-unique-paths](https://github.com/vips725/LEETCODE/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/vips725/LEETCODE/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/vips725/LEETCODE/tree/master/0096-unique-binary-search-trees) |
+| [0564-find-the-closest-palindrome](https://github.com/vips725/LEETCODE/tree/master/0564-find-the-closest-palindrome) |
 | [0628-maximum-product-of-three-numbers](https://github.com/vips725/LEETCODE/tree/master/0628-maximum-product-of-three-numbers) |
 | [0836-rectangle-overlap](https://github.com/vips725/LEETCODE/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/vips725/LEETCODE/tree/master/0877-stone-game) |
