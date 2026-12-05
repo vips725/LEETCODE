@@ -96,6 +96,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/vips725/LEETCODE/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/vips725/LEETCODE/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1202-smallest-string-with-swaps](https://github.com/vips725/LEETCODE/tree/master/1202-smallest-string-with-swaps) |
+| [1447-simplified-fractions](https://github.com/vips725/LEETCODE/tree/master/1447-simplified-fractions) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/vips725/LEETCODE/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/vips725/LEETCODE/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/vips725/LEETCODE/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
@@ -254,6 +255,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0836-rectangle-overlap](https://github.com/vips725/LEETCODE/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/vips725/LEETCODE/tree/master/0877-stone-game) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/vips725/LEETCODE/tree/master/1401-circle-and-rectangle-overlapping) |
+| [1447-simplified-fractions](https://github.com/vips725/LEETCODE/tree/master/1447-simplified-fractions) |
 | [1563-stone-game-v](https://github.com/vips725/LEETCODE/tree/master/1563-stone-game-v) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/vips725/LEETCODE/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1927-sum-game](https://github.com/vips725/LEETCODE/tree/master/1927-sum-game) |
@@ -495,6 +497,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 ## Number Theory
 |  |
 | ------- |
+| [1447-simplified-fractions](https://github.com/vips725/LEETCODE/tree/master/1447-simplified-fractions) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/vips725/LEETCODE/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/vips725/LEETCODE/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Sweep Line
@@ -525,10 +528,12 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 ## Euclidean Algorithm
 |  |
 | ------- |
+| [1447-simplified-fractions](https://github.com/vips725/LEETCODE/tree/master/1447-simplified-fractions) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/vips725/LEETCODE/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Greatest Common Divisor
 |  |
 | ------- |
+| [1447-simplified-fractions](https://github.com/vips725/LEETCODE/tree/master/1447-simplified-fractions) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/vips725/LEETCODE/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Quicksort
 |  |
