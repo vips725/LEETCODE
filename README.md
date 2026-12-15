@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/vips725/LEETCODE/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [2540-minimum-common-value](https://github.com/vips725/LEETCODE/tree/master/2540-minimum-common-value) |
 | [2555-maximize-win-from-two-segments](https://github.com/vips725/LEETCODE/tree/master/2555-maximize-win-from-two-segments) |
+| [2762-continuous-subarrays](https://github.com/vips725/LEETCODE/tree/master/2762-continuous-subarrays) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/vips725/LEETCODE/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/vips725/LEETCODE/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/vips725/LEETCODE/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -160,6 +161,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/vips725/LEETCODE/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/vips725/LEETCODE/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2555-maximize-win-from-two-segments](https://github.com/vips725/LEETCODE/tree/master/2555-maximize-win-from-two-segments) |
+| [2762-continuous-subarrays](https://github.com/vips725/LEETCODE/tree/master/2762-continuous-subarrays) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/vips725/LEETCODE/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/vips725/LEETCODE/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 ## Binary Search
@@ -238,6 +240,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [1046-last-stone-weight](https://github.com/vips725/LEETCODE/tree/master/1046-last-stone-weight) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/vips725/LEETCODE/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/vips725/LEETCODE/tree/master/2333-minimum-sum-of-squared-difference) |
+| [2762-continuous-subarrays](https://github.com/vips725/LEETCODE/tree/master/2762-continuous-subarrays) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/vips725/LEETCODE/tree/master/2812-find-the-safest-path-in-a-grid) |
 ## Matrix
 |  |
@@ -640,4 +643,16 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 |  |
 | ------- |
 | [0494-target-sum](https://github.com/vips725/LEETCODE/tree/master/0494-target-sum) |
+## Queue
+|  |
+| ------- |
+| [2762-continuous-subarrays](https://github.com/vips725/LEETCODE/tree/master/2762-continuous-subarrays) |
+## Ordered Set
+|  |
+| ------- |
+| [2762-continuous-subarrays](https://github.com/vips725/LEETCODE/tree/master/2762-continuous-subarrays) |
+## Monotonic Queue
+|  |
+| ------- |
+| [2762-continuous-subarrays](https://github.com/vips725/LEETCODE/tree/master/2762-continuous-subarrays) |
 <!---LeetCode Topics End-->
