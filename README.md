@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0198-house-robber](https://github.com/vips725/LEETCODE/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/vips725/LEETCODE/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/vips725/LEETCODE/tree/master/0215-kth-largest-element-in-an-array) |
+| [0238-product-of-array-except-self](https://github.com/vips725/LEETCODE/tree/master/0238-product-of-array-except-self) |
 | [0275-h-index-ii](https://github.com/vips725/LEETCODE/tree/master/0275-h-index-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/vips725/LEETCODE/tree/master/0300-longest-increasing-subsequence) |
 | [0347-top-k-frequent-elements](https://github.com/vips725/LEETCODE/tree/master/0347-top-k-frequent-elements) |
@@ -508,6 +509,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 ## Prefix Sum
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/vips725/LEETCODE/tree/master/0238-product-of-array-except-self) |
 | [0525-contiguous-array](https://github.com/vips725/LEETCODE/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/vips725/LEETCODE/tree/master/0560-subarray-sum-equals-k) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/vips725/LEETCODE/tree/master/0974-subarray-sums-divisible-by-k) |
