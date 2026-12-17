@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [3727-maximum-alternating-sum-of-squares](https://github.com/vips725/LEETCODE/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/vips725/LEETCODE/tree/master/3731-find-missing-elements) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/vips725/LEETCODE/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/vips725/LEETCODE/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/vips725/LEETCODE/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## String
 |  |
@@ -612,6 +613,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 |  |
 | ------- |
 | [2778-sum-of-squares-of-special-elements](https://github.com/vips725/LEETCODE/tree/master/2778-sum-of-squares-of-special-elements) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/vips725/LEETCODE/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Graph Coloring
 |  |
 | ------- |
