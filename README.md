@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0692-top-k-frequent-words](https://github.com/vips725/LEETCODE/tree/master/0692-top-k-frequent-words) |
 | [0695-max-area-of-island](https://github.com/vips725/LEETCODE/tree/master/0695-max-area-of-island) |
 | [0740-delete-and-earn](https://github.com/vips725/LEETCODE/tree/master/0740-delete-and-earn) |
+| [0746-min-cost-climbing-stairs](https://github.com/vips725/LEETCODE/tree/master/0746-min-cost-climbing-stairs) |
 | [0773-sliding-puzzle](https://github.com/vips725/LEETCODE/tree/master/0773-sliding-puzzle) |
 | [0778-swim-in-rising-water](https://github.com/vips725/LEETCODE/tree/master/0778-swim-in-rising-water) |
 | [0825-friends-of-appropriate-ages](https://github.com/vips725/LEETCODE/tree/master/0825-friends-of-appropriate-ages) |
@@ -314,6 +315,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0494-target-sum](https://github.com/vips725/LEETCODE/tree/master/0494-target-sum) |
 | [0576-out-of-boundary-paths](https://github.com/vips725/LEETCODE/tree/master/0576-out-of-boundary-paths) |
 | [0740-delete-and-earn](https://github.com/vips725/LEETCODE/tree/master/0740-delete-and-earn) |
+| [0746-min-cost-climbing-stairs](https://github.com/vips725/LEETCODE/tree/master/0746-min-cost-climbing-stairs) |
 | [0773-sliding-puzzle](https://github.com/vips725/LEETCODE/tree/master/0773-sliding-puzzle) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/vips725/LEETCODE/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0834-sum-of-distances-in-tree](https://github.com/vips725/LEETCODE/tree/master/0834-sum-of-distances-in-tree) |
