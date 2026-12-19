@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0300-longest-increasing-subsequence](https://github.com/vips725/LEETCODE/tree/master/0300-longest-increasing-subsequence) |
 | [0347-top-k-frequent-elements](https://github.com/vips725/LEETCODE/tree/master/0347-top-k-frequent-elements) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/vips725/LEETCODE/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0416-partition-equal-subset-sum](https://github.com/vips725/LEETCODE/tree/master/0416-partition-equal-subset-sum) |
 | [0455-assign-cookies](https://github.com/vips725/LEETCODE/tree/master/0455-assign-cookies) |
 | [0494-target-sum](https://github.com/vips725/LEETCODE/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/vips725/LEETCODE/tree/master/0496-next-greater-element-i) |
@@ -307,6 +308,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0096-unique-binary-search-trees](https://github.com/vips725/LEETCODE/tree/master/0096-unique-binary-search-trees) |
 | [0198-house-robber](https://github.com/vips725/LEETCODE/tree/master/0198-house-robber) |
 | [0300-longest-increasing-subsequence](https://github.com/vips725/LEETCODE/tree/master/0300-longest-increasing-subsequence) |
+| [0416-partition-equal-subset-sum](https://github.com/vips725/LEETCODE/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/vips725/LEETCODE/tree/master/0494-target-sum) |
 | [0576-out-of-boundary-paths](https://github.com/vips725/LEETCODE/tree/master/0576-out-of-boundary-paths) |
 | [0773-sliding-puzzle](https://github.com/vips725/LEETCODE/tree/master/0773-sliding-puzzle) |
@@ -661,11 +663,13 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 ## Knapsack Problem
 |  |
 | ------- |
+| [0416-partition-equal-subset-sum](https://github.com/vips725/LEETCODE/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/vips725/LEETCODE/tree/master/0494-target-sum) |
 | [1049-last-stone-weight-ii](https://github.com/vips725/LEETCODE/tree/master/1049-last-stone-weight-ii) |
 ## 0-1 Knapsack
 |  |
 | ------- |
+| [0416-partition-equal-subset-sum](https://github.com/vips725/LEETCODE/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/vips725/LEETCODE/tree/master/0494-target-sum) |
 | [1049-last-stone-weight-ii](https://github.com/vips725/LEETCODE/tree/master/1049-last-stone-weight-ii) |
 ## Queue
