@@ -222,6 +222,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0200-number-of-islands](https://github.com/vips725/LEETCODE/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/vips725/LEETCODE/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/vips725/LEETCODE/tree/master/0210-course-schedule-ii) |
+| [0279-perfect-squares](https://github.com/vips725/LEETCODE/tree/master/0279-perfect-squares) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/vips725/LEETCODE/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0695-max-area-of-island](https://github.com/vips725/LEETCODE/tree/master/0695-max-area-of-island) |
 | [0743-network-delay-time](https://github.com/vips725/LEETCODE/tree/master/0743-network-delay-time) |
@@ -291,6 +292,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0062-unique-paths](https://github.com/vips725/LEETCODE/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/vips725/LEETCODE/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/vips725/LEETCODE/tree/master/0096-unique-binary-search-trees) |
+| [0279-perfect-squares](https://github.com/vips725/LEETCODE/tree/master/0279-perfect-squares) |
 | [0423-reconstruct-original-digits-from-english](https://github.com/vips725/LEETCODE/tree/master/0423-reconstruct-original-digits-from-english) |
 | [0564-find-the-closest-palindrome](https://github.com/vips725/LEETCODE/tree/master/0564-find-the-closest-palindrome) |
 | [0628-maximum-product-of-three-numbers](https://github.com/vips725/LEETCODE/tree/master/0628-maximum-product-of-three-numbers) |
@@ -323,6 +325,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0095-unique-binary-search-trees-ii](https://github.com/vips725/LEETCODE/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/vips725/LEETCODE/tree/master/0096-unique-binary-search-trees) |
 | [0198-house-robber](https://github.com/vips725/LEETCODE/tree/master/0198-house-robber) |
+| [0279-perfect-squares](https://github.com/vips725/LEETCODE/tree/master/0279-perfect-squares) |
 | [0300-longest-increasing-subsequence](https://github.com/vips725/LEETCODE/tree/master/0300-longest-increasing-subsequence) |
 | [0416-partition-equal-subset-sum](https://github.com/vips725/LEETCODE/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/vips725/LEETCODE/tree/master/0494-target-sum) |
@@ -688,6 +691,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 ## Knapsack Problem
 |  |
 | ------- |
+| [0279-perfect-squares](https://github.com/vips725/LEETCODE/tree/master/0279-perfect-squares) |
 | [0416-partition-equal-subset-sum](https://github.com/vips725/LEETCODE/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/vips725/LEETCODE/tree/master/0494-target-sum) |
 | [1049-last-stone-weight-ii](https://github.com/vips725/LEETCODE/tree/master/1049-last-stone-weight-ii) |
@@ -725,4 +729,8 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/vips725/LEETCODE/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/vips725/LEETCODE/tree/master/0279-perfect-squares) |
 <!---LeetCode Topics End-->
