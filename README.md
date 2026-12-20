@@ -104,6 +104,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0038-count-and-say](https://github.com/vips725/LEETCODE/tree/master/0038-count-and-say) |
 | [0076-minimum-window-substring](https://github.com/vips725/LEETCODE/tree/master/0076-minimum-window-substring) |
 | [0087-scramble-string](https://github.com/vips725/LEETCODE/tree/master/0087-scramble-string) |
+| [0091-decode-ways](https://github.com/vips725/LEETCODE/tree/master/0091-decode-ways) |
 | [0151-reverse-words-in-a-string](https://github.com/vips725/LEETCODE/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/vips725/LEETCODE/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/vips725/LEETCODE/tree/master/0383-ransom-note) |
@@ -318,6 +319,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0062-unique-paths](https://github.com/vips725/LEETCODE/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/vips725/LEETCODE/tree/master/0070-climbing-stairs) |
 | [0087-scramble-string](https://github.com/vips725/LEETCODE/tree/master/0087-scramble-string) |
+| [0091-decode-ways](https://github.com/vips725/LEETCODE/tree/master/0091-decode-ways) |
 | [0095-unique-binary-search-trees-ii](https://github.com/vips725/LEETCODE/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/vips725/LEETCODE/tree/master/0096-unique-binary-search-trees) |
 | [0198-house-robber](https://github.com/vips725/LEETCODE/tree/master/0198-house-robber) |
