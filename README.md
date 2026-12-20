@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0520-detect-capital](https://github.com/vips725/LEETCODE/tree/master/0520-detect-capital) |
 | [0564-find-the-closest-palindrome](https://github.com/vips725/LEETCODE/tree/master/0564-find-the-closest-palindrome) |
 | [0692-top-k-frequent-words](https://github.com/vips725/LEETCODE/tree/master/0692-top-k-frequent-words) |
+| [0838-push-dominoes](https://github.com/vips725/LEETCODE/tree/master/0838-push-dominoes) |
 | [0844-backspace-string-compare](https://github.com/vips725/LEETCODE/tree/master/0844-backspace-string-compare) |
 | [0856-score-of-parentheses](https://github.com/vips725/LEETCODE/tree/master/0856-score-of-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/vips725/LEETCODE/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -329,6 +330,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0773-sliding-puzzle](https://github.com/vips725/LEETCODE/tree/master/0773-sliding-puzzle) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/vips725/LEETCODE/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0834-sum-of-distances-in-tree](https://github.com/vips725/LEETCODE/tree/master/0834-sum-of-distances-in-tree) |
+| [0838-push-dominoes](https://github.com/vips725/LEETCODE/tree/master/0838-push-dominoes) |
 | [0877-stone-game](https://github.com/vips725/LEETCODE/tree/master/0877-stone-game) |
 | [0931-minimum-falling-path-sum](https://github.com/vips725/LEETCODE/tree/master/0931-minimum-falling-path-sum) |
 | [0983-minimum-cost-for-tickets](https://github.com/vips725/LEETCODE/tree/master/0983-minimum-cost-for-tickets) |
@@ -434,6 +436,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/vips725/LEETCODE/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0825-friends-of-appropriate-ages](https://github.com/vips725/LEETCODE/tree/master/0825-friends-of-appropriate-ages) |
 | [0826-most-profit-assigning-work](https://github.com/vips725/LEETCODE/tree/master/0826-most-profit-assigning-work) |
+| [0838-push-dominoes](https://github.com/vips725/LEETCODE/tree/master/0838-push-dominoes) |
 | [0844-backspace-string-compare](https://github.com/vips725/LEETCODE/tree/master/0844-backspace-string-compare) |
 | [0986-interval-list-intersections](https://github.com/vips725/LEETCODE/tree/master/0986-interval-list-intersections) |
 | [1508-range-sum-of-sorted-subarray-sums](https://github.com/vips725/LEETCODE/tree/master/1508-range-sum-of-sorted-subarray-sums) |
