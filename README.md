@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0055-jump-game](https://github.com/vips725/LEETCODE/tree/master/0055-jump-game) |
 | [0057-insert-interval](https://github.com/vips725/LEETCODE/tree/master/0057-insert-interval) |
 | [0074-search-a-2d-matrix](https://github.com/vips725/LEETCODE/tree/master/0074-search-a-2d-matrix) |
+| [0120-triangle](https://github.com/vips725/LEETCODE/tree/master/0120-triangle) |
 | [0130-surrounded-regions](https://github.com/vips725/LEETCODE/tree/master/0130-surrounded-regions) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/vips725/LEETCODE/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0198-house-robber](https://github.com/vips725/LEETCODE/tree/master/0198-house-robber) |
@@ -330,6 +331,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0091-decode-ways](https://github.com/vips725/LEETCODE/tree/master/0091-decode-ways) |
 | [0095-unique-binary-search-trees-ii](https://github.com/vips725/LEETCODE/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/vips725/LEETCODE/tree/master/0096-unique-binary-search-trees) |
+| [0120-triangle](https://github.com/vips725/LEETCODE/tree/master/0120-triangle) |
 | [0198-house-robber](https://github.com/vips725/LEETCODE/tree/master/0198-house-robber) |
 | [0279-perfect-squares](https://github.com/vips725/LEETCODE/tree/master/0279-perfect-squares) |
 | [0300-longest-increasing-subsequence](https://github.com/vips725/LEETCODE/tree/master/0300-longest-increasing-subsequence) |
