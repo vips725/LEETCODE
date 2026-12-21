@@ -121,6 +121,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0856-score-of-parentheses](https://github.com/vips725/LEETCODE/tree/master/0856-score-of-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/vips725/LEETCODE/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/vips725/LEETCODE/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
+| [1143-longest-common-subsequence](https://github.com/vips725/LEETCODE/tree/master/1143-longest-common-subsequence) |
 | [1202-smallest-string-with-swaps](https://github.com/vips725/LEETCODE/tree/master/1202-smallest-string-with-swaps) |
 | [1447-simplified-fractions](https://github.com/vips725/LEETCODE/tree/master/1447-simplified-fractions) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/vips725/LEETCODE/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
@@ -348,6 +349,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0931-minimum-falling-path-sum](https://github.com/vips725/LEETCODE/tree/master/0931-minimum-falling-path-sum) |
 | [0983-minimum-cost-for-tickets](https://github.com/vips725/LEETCODE/tree/master/0983-minimum-cost-for-tickets) |
 | [1049-last-stone-weight-ii](https://github.com/vips725/LEETCODE/tree/master/1049-last-stone-weight-ii) |
+| [1143-longest-common-subsequence](https://github.com/vips725/LEETCODE/tree/master/1143-longest-common-subsequence) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/vips725/LEETCODE/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/vips725/LEETCODE/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/vips725/LEETCODE/tree/master/1547-minimum-cost-to-cut-a-stick) |
@@ -747,4 +749,8 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0279-perfect-squares](https://github.com/vips725/LEETCODE/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/vips725/LEETCODE/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/vips725/LEETCODE/tree/master/0518-coin-change-ii) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/vips725/LEETCODE/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
