@@ -115,6 +115,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0383-ransom-note](https://github.com/vips725/LEETCODE/tree/master/0383-ransom-note) |
 | [0423-reconstruct-original-digits-from-english](https://github.com/vips725/LEETCODE/tree/master/0423-reconstruct-original-digits-from-english) |
 | [0424-longest-repeating-character-replacement](https://github.com/vips725/LEETCODE/tree/master/0424-longest-repeating-character-replacement) |
+| [0516-longest-palindromic-subsequence](https://github.com/vips725/LEETCODE/tree/master/0516-longest-palindromic-subsequence) |
 | [0520-detect-capital](https://github.com/vips725/LEETCODE/tree/master/0520-detect-capital) |
 | [0564-find-the-closest-palindrome](https://github.com/vips725/LEETCODE/tree/master/0564-find-the-closest-palindrome) |
 | [0692-top-k-frequent-words](https://github.com/vips725/LEETCODE/tree/master/0692-top-k-frequent-words) |
@@ -342,6 +343,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0377-combination-sum-iv](https://github.com/vips725/LEETCODE/tree/master/0377-combination-sum-iv) |
 | [0416-partition-equal-subset-sum](https://github.com/vips725/LEETCODE/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/vips725/LEETCODE/tree/master/0494-target-sum) |
+| [0516-longest-palindromic-subsequence](https://github.com/vips725/LEETCODE/tree/master/0516-longest-palindromic-subsequence) |
 | [0518-coin-change-ii](https://github.com/vips725/LEETCODE/tree/master/0518-coin-change-ii) |
 | [0576-out-of-boundary-paths](https://github.com/vips725/LEETCODE/tree/master/0576-out-of-boundary-paths) |
 | [0740-delete-and-earn](https://github.com/vips725/LEETCODE/tree/master/0740-delete-and-earn) |
