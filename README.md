@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0120-triangle](https://github.com/vips725/LEETCODE/tree/master/0120-triangle) |
 | [0130-surrounded-regions](https://github.com/vips725/LEETCODE/tree/master/0130-surrounded-regions) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/vips725/LEETCODE/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0174-dungeon-game](https://github.com/vips725/LEETCODE/tree/master/0174-dungeon-game) |
 | [0198-house-robber](https://github.com/vips725/LEETCODE/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/vips725/LEETCODE/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/vips725/LEETCODE/tree/master/0215-kth-largest-element-in-an-array) |
@@ -301,6 +302,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0063-unique-paths-ii](https://github.com/vips725/LEETCODE/tree/master/0063-unique-paths-ii) |
 | [0074-search-a-2d-matrix](https://github.com/vips725/LEETCODE/tree/master/0074-search-a-2d-matrix) |
 | [0130-surrounded-regions](https://github.com/vips725/LEETCODE/tree/master/0130-surrounded-regions) |
+| [0174-dungeon-game](https://github.com/vips725/LEETCODE/tree/master/0174-dungeon-game) |
 | [0200-number-of-islands](https://github.com/vips725/LEETCODE/tree/master/0200-number-of-islands) |
 | [0542-01-matrix](https://github.com/vips725/LEETCODE/tree/master/0542-01-matrix) |
 | [0695-max-area-of-island](https://github.com/vips725/LEETCODE/tree/master/0695-max-area-of-island) |
@@ -354,6 +356,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0095-unique-binary-search-trees-ii](https://github.com/vips725/LEETCODE/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/vips725/LEETCODE/tree/master/0096-unique-binary-search-trees) |
 | [0120-triangle](https://github.com/vips725/LEETCODE/tree/master/0120-triangle) |
+| [0174-dungeon-game](https://github.com/vips725/LEETCODE/tree/master/0174-dungeon-game) |
 | [0198-house-robber](https://github.com/vips725/LEETCODE/tree/master/0198-house-robber) |
 | [0279-perfect-squares](https://github.com/vips725/LEETCODE/tree/master/0279-perfect-squares) |
 | [0300-longest-increasing-subsequence](https://github.com/vips725/LEETCODE/tree/master/0300-longest-increasing-subsequence) |
