@@ -243,6 +243,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0778-swim-in-rising-water](https://github.com/vips725/LEETCODE/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/vips725/LEETCODE/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/vips725/LEETCODE/tree/master/0787-cheapest-flights-within-k-stops) |
+| [0802-find-eventual-safe-states](https://github.com/vips725/LEETCODE/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/vips725/LEETCODE/tree/master/0841-keys-and-rooms) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/vips725/LEETCODE/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [0994-rotting-oranges](https://github.com/vips725/LEETCODE/tree/master/0994-rotting-oranges) |
@@ -441,6 +442,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0778-swim-in-rising-water](https://github.com/vips725/LEETCODE/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/vips725/LEETCODE/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/vips725/LEETCODE/tree/master/0787-cheapest-flights-within-k-stops) |
+| [0802-find-eventual-safe-states](https://github.com/vips725/LEETCODE/tree/master/0802-find-eventual-safe-states) |
 | [0834-sum-of-distances-in-tree](https://github.com/vips725/LEETCODE/tree/master/0834-sum-of-distances-in-tree) |
 | [0841-keys-and-rooms](https://github.com/vips725/LEETCODE/tree/master/0841-keys-and-rooms) |
 | [1202-smallest-string-with-swaps](https://github.com/vips725/LEETCODE/tree/master/1202-smallest-string-with-swaps) |
@@ -459,6 +461,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0743-network-delay-time](https://github.com/vips725/LEETCODE/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/vips725/LEETCODE/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/vips725/LEETCODE/tree/master/0787-cheapest-flights-within-k-stops) |
+| [0802-find-eventual-safe-states](https://github.com/vips725/LEETCODE/tree/master/0802-find-eventual-safe-states) |
 | [0834-sum-of-distances-in-tree](https://github.com/vips725/LEETCODE/tree/master/0834-sum-of-distances-in-tree) |
 | [0841-keys-and-rooms](https://github.com/vips725/LEETCODE/tree/master/0841-keys-and-rooms) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/vips725/LEETCODE/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -702,6 +705,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | ------- |
 | [0207-course-schedule](https://github.com/vips725/LEETCODE/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/vips725/LEETCODE/tree/master/0210-course-schedule-ii) |
+| [0802-find-eventual-safe-states](https://github.com/vips725/LEETCODE/tree/master/0802-find-eventual-safe-states) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/vips725/LEETCODE/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Directed Acyclic Graph
 |  |
@@ -775,4 +779,12 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/vips725/LEETCODE/tree/master/1143-longest-common-subsequence) |
+## Kosaraju's Algorithm
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/vips725/LEETCODE/tree/master/0802-find-eventual-safe-states) |
+## Tarjan's SCC Algorithm
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/vips725/LEETCODE/tree/master/0802-find-eventual-safe-states) |
 <!---LeetCode Topics End-->
