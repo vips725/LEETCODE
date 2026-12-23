@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0377-combination-sum-iv](https://github.com/vips725/LEETCODE/tree/master/0377-combination-sum-iv) |
 | [0416-partition-equal-subset-sum](https://github.com/vips725/LEETCODE/tree/master/0416-partition-equal-subset-sum) |
 | [0455-assign-cookies](https://github.com/vips725/LEETCODE/tree/master/0455-assign-cookies) |
+| [0474-ones-and-zeroes](https://github.com/vips725/LEETCODE/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/vips725/LEETCODE/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/vips725/LEETCODE/tree/master/0496-next-greater-element-i) |
 | [0502-ipo](https://github.com/vips725/LEETCODE/tree/master/0502-ipo) |
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0383-ransom-note](https://github.com/vips725/LEETCODE/tree/master/0383-ransom-note) |
 | [0423-reconstruct-original-digits-from-english](https://github.com/vips725/LEETCODE/tree/master/0423-reconstruct-original-digits-from-english) |
 | [0424-longest-repeating-character-replacement](https://github.com/vips725/LEETCODE/tree/master/0424-longest-repeating-character-replacement) |
+| [0474-ones-and-zeroes](https://github.com/vips725/LEETCODE/tree/master/0474-ones-and-zeroes) |
 | [0516-longest-palindromic-subsequence](https://github.com/vips725/LEETCODE/tree/master/0516-longest-palindromic-subsequence) |
 | [0520-detect-capital](https://github.com/vips725/LEETCODE/tree/master/0520-detect-capital) |
 | [0564-find-the-closest-palindrome](https://github.com/vips725/LEETCODE/tree/master/0564-find-the-closest-palindrome) |
@@ -363,6 +365,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0322-coin-change](https://github.com/vips725/LEETCODE/tree/master/0322-coin-change) |
 | [0377-combination-sum-iv](https://github.com/vips725/LEETCODE/tree/master/0377-combination-sum-iv) |
 | [0416-partition-equal-subset-sum](https://github.com/vips725/LEETCODE/tree/master/0416-partition-equal-subset-sum) |
+| [0474-ones-and-zeroes](https://github.com/vips725/LEETCODE/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/vips725/LEETCODE/tree/master/0494-target-sum) |
 | [0516-longest-palindromic-subsequence](https://github.com/vips725/LEETCODE/tree/master/0516-longest-palindromic-subsequence) |
 | [0518-coin-change-ii](https://github.com/vips725/LEETCODE/tree/master/0518-coin-change-ii) |
@@ -751,6 +754,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0279-perfect-squares](https://github.com/vips725/LEETCODE/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/vips725/LEETCODE/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/vips725/LEETCODE/tree/master/0416-partition-equal-subset-sum) |
+| [0474-ones-and-zeroes](https://github.com/vips725/LEETCODE/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/vips725/LEETCODE/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/vips725/LEETCODE/tree/master/0518-coin-change-ii) |
 | [1049-last-stone-weight-ii](https://github.com/vips725/LEETCODE/tree/master/1049-last-stone-weight-ii) |
@@ -758,6 +762,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/vips725/LEETCODE/tree/master/0416-partition-equal-subset-sum) |
+| [0474-ones-and-zeroes](https://github.com/vips725/LEETCODE/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/vips725/LEETCODE/tree/master/0494-target-sum) |
 | [1049-last-stone-weight-ii](https://github.com/vips725/LEETCODE/tree/master/1049-last-stone-weight-ii) |
 ## Queue
