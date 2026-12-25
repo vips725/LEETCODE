@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [3727-maximum-alternating-sum-of-squares](https://github.com/vips725/LEETCODE/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/vips725/LEETCODE/tree/master/3731-find-missing-elements) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/vips725/LEETCODE/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3742-maximum-path-score-in-a-grid](https://github.com/vips725/LEETCODE/tree/master/3742-maximum-path-score-in-a-grid) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/vips725/LEETCODE/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/vips725/LEETCODE/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## String
@@ -320,6 +321,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [1992-find-all-groups-of-farmland](https://github.com/vips725/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/vips725/LEETCODE/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/vips725/LEETCODE/tree/master/3568-minimum-moves-to-clean-the-classroom) |
+| [3742-maximum-path-score-in-a-grid](https://github.com/vips725/LEETCODE/tree/master/3742-maximum-path-score-in-a-grid) |
 ## Math
 |  |
 | ------- |
@@ -401,6 +403,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/vips725/LEETCODE/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3524-find-x-value-of-array-i](https://github.com/vips725/LEETCODE/tree/master/3524-find-x-value-of-array-i) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/vips725/LEETCODE/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3742-maximum-path-score-in-a-grid](https://github.com/vips725/LEETCODE/tree/master/3742-maximum-path-score-in-a-grid) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/vips725/LEETCODE/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Tree
 |  |
