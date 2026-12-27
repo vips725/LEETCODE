@@ -118,6 +118,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0005-longest-palindromic-substring](https://github.com/vips725/LEETCODE/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/vips725/LEETCODE/tree/master/0006-zigzag-conversion) |
 | [0038-count-and-say](https://github.com/vips725/LEETCODE/tree/master/0038-count-and-say) |
+| [0072-edit-distance](https://github.com/vips725/LEETCODE/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/vips725/LEETCODE/tree/master/0076-minimum-window-substring) |
 | [0087-scramble-string](https://github.com/vips725/LEETCODE/tree/master/0087-scramble-string) |
 | [0091-decode-ways](https://github.com/vips725/LEETCODE/tree/master/0091-decode-ways) |
@@ -365,6 +366,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0063-unique-paths-ii](https://github.com/vips725/LEETCODE/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/vips725/LEETCODE/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/vips725/LEETCODE/tree/master/0070-climbing-stairs) |
+| [0072-edit-distance](https://github.com/vips725/LEETCODE/tree/master/0072-edit-distance) |
 | [0087-scramble-string](https://github.com/vips725/LEETCODE/tree/master/0087-scramble-string) |
 | [0091-decode-ways](https://github.com/vips725/LEETCODE/tree/master/0091-decode-ways) |
 | [0095-unique-binary-search-trees-ii](https://github.com/vips725/LEETCODE/tree/master/0095-unique-binary-search-trees-ii) |
