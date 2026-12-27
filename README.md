@@ -115,6 +115,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/vips725/LEETCODE/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0005-longest-palindromic-substring](https://github.com/vips725/LEETCODE/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/vips725/LEETCODE/tree/master/0006-zigzag-conversion) |
 | [0038-count-and-say](https://github.com/vips725/LEETCODE/tree/master/0038-count-and-say) |
 | [0076-minimum-window-substring](https://github.com/vips725/LEETCODE/tree/master/0076-minimum-window-substring) |
@@ -355,6 +356,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/vips725/LEETCODE/tree/master/0005-longest-palindromic-substring) |
 | [0055-jump-game](https://github.com/vips725/LEETCODE/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/vips725/LEETCODE/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/vips725/LEETCODE/tree/master/0063-unique-paths-ii) |
@@ -497,6 +499,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/vips725/LEETCODE/tree/master/0005-longest-palindromic-substring) |
 | [0151-reverse-words-in-a-string](https://github.com/vips725/LEETCODE/tree/master/0151-reverse-words-in-a-string) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/vips725/LEETCODE/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0455-assign-cookies](https://github.com/vips725/LEETCODE/tree/master/0455-assign-cookies) |
@@ -829,4 +832,8 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 |  |
 | ------- |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/vips725/LEETCODE/tree/master/0698-partition-to-k-equal-sum-subsets) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/vips725/LEETCODE/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
