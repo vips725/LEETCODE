@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0063-unique-paths-ii](https://github.com/vips725/LEETCODE/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/vips725/LEETCODE/tree/master/0064-minimum-path-sum) |
 | [0074-search-a-2d-matrix](https://github.com/vips725/LEETCODE/tree/master/0074-search-a-2d-matrix) |
+| [0085-maximal-rectangle](https://github.com/vips725/LEETCODE/tree/master/0085-maximal-rectangle) |
 | [0120-triangle](https://github.com/vips725/LEETCODE/tree/master/0120-triangle) |
 | [0130-surrounded-regions](https://github.com/vips725/LEETCODE/tree/master/0130-surrounded-regions) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/vips725/LEETCODE/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -318,6 +319,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0063-unique-paths-ii](https://github.com/vips725/LEETCODE/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/vips725/LEETCODE/tree/master/0064-minimum-path-sum) |
 | [0074-search-a-2d-matrix](https://github.com/vips725/LEETCODE/tree/master/0074-search-a-2d-matrix) |
+| [0085-maximal-rectangle](https://github.com/vips725/LEETCODE/tree/master/0085-maximal-rectangle) |
 | [0130-surrounded-regions](https://github.com/vips725/LEETCODE/tree/master/0130-surrounded-regions) |
 | [0174-dungeon-game](https://github.com/vips725/LEETCODE/tree/master/0174-dungeon-game) |
 | [0200-number-of-islands](https://github.com/vips725/LEETCODE/tree/master/0200-number-of-islands) |
@@ -375,6 +377,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0064-minimum-path-sum](https://github.com/vips725/LEETCODE/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/vips725/LEETCODE/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/vips725/LEETCODE/tree/master/0072-edit-distance) |
+| [0085-maximal-rectangle](https://github.com/vips725/LEETCODE/tree/master/0085-maximal-rectangle) |
 | [0087-scramble-string](https://github.com/vips725/LEETCODE/tree/master/0087-scramble-string) |
 | [0091-decode-ways](https://github.com/vips725/LEETCODE/tree/master/0091-decode-ways) |
 | [0095-unique-binary-search-trees-ii](https://github.com/vips725/LEETCODE/tree/master/0095-unique-binary-search-trees-ii) |
@@ -538,6 +541,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 ## Stack
 |  |
 | ------- |
+| [0085-maximal-rectangle](https://github.com/vips725/LEETCODE/tree/master/0085-maximal-rectangle) |
 | [0496-next-greater-element-i](https://github.com/vips725/LEETCODE/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/vips725/LEETCODE/tree/master/0503-next-greater-element-ii) |
 | [0844-backspace-string-compare](https://github.com/vips725/LEETCODE/tree/master/0844-backspace-string-compare) |
@@ -664,6 +668,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 ## Monotonic Stack
 |  |
 | ------- |
+| [0085-maximal-rectangle](https://github.com/vips725/LEETCODE/tree/master/0085-maximal-rectangle) |
 | [0496-next-greater-element-i](https://github.com/vips725/LEETCODE/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/vips725/LEETCODE/tree/master/0503-next-greater-element-ii) |
 | [2104-sum-of-subarray-ranges](https://github.com/vips725/LEETCODE/tree/master/2104-sum-of-subarray-ranges) |
