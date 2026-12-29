@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0120-triangle](https://github.com/vips725/LEETCODE/tree/master/0120-triangle) |
 | [0130-surrounded-regions](https://github.com/vips725/LEETCODE/tree/master/0130-surrounded-regions) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/vips725/LEETCODE/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/vips725/LEETCODE/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0174-dungeon-game](https://github.com/vips725/LEETCODE/tree/master/0174-dungeon-game) |
 | [0198-house-robber](https://github.com/vips725/LEETCODE/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/vips725/LEETCODE/tree/master/0200-number-of-islands) |
@@ -231,6 +232,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/vips725/LEETCODE/tree/master/0074-search-a-2d-matrix) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/vips725/LEETCODE/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/vips725/LEETCODE/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0275-h-index-ii](https://github.com/vips725/LEETCODE/tree/master/0275-h-index-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/vips725/LEETCODE/tree/master/0300-longest-increasing-subsequence) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/vips725/LEETCODE/tree/master/0350-intersection-of-two-arrays-ii) |
