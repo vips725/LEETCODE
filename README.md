@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0986-interval-list-intersections](https://github.com/vips725/LEETCODE/tree/master/0986-interval-list-intersections) |
 | [0994-rotting-oranges](https://github.com/vips725/LEETCODE/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/vips725/LEETCODE/tree/master/1004-max-consecutive-ones-iii) |
+| [1011-capacity-to-ship-packages-within-d-days](https://github.com/vips725/LEETCODE/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1046-last-stone-weight](https://github.com/vips725/LEETCODE/tree/master/1046-last-stone-weight) |
 | [1048-longest-string-chain](https://github.com/vips725/LEETCODE/tree/master/1048-longest-string-chain) |
 | [1049-last-stone-weight-ii](https://github.com/vips725/LEETCODE/tree/master/1049-last-stone-weight-ii) |
@@ -243,6 +244,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0826-most-profit-assigning-work](https://github.com/vips725/LEETCODE/tree/master/0826-most-profit-assigning-work) |
 | [0875-koko-eating-bananas](https://github.com/vips725/LEETCODE/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/vips725/LEETCODE/tree/master/1004-max-consecutive-ones-iii) |
+| [1011-capacity-to-ship-packages-within-d-days](https://github.com/vips725/LEETCODE/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/vips725/LEETCODE/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/vips725/LEETCODE/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/vips725/LEETCODE/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
