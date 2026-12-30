@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/vips725/LEETCODE/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [0904-fruit-into-baskets](https://github.com/vips725/LEETCODE/tree/master/0904-fruit-into-baskets) |
 | [0931-minimum-falling-path-sum](https://github.com/vips725/LEETCODE/tree/master/0931-minimum-falling-path-sum) |
+| [0934-shortest-bridge](https://github.com/vips725/LEETCODE/tree/master/0934-shortest-bridge) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/vips725/LEETCODE/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0983-minimum-cost-for-tickets](https://github.com/vips725/LEETCODE/tree/master/0983-minimum-cost-for-tickets) |
 | [0986-interval-list-intersections](https://github.com/vips725/LEETCODE/tree/master/0986-interval-list-intersections) |
@@ -286,6 +287,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0787-cheapest-flights-within-k-stops](https://github.com/vips725/LEETCODE/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/vips725/LEETCODE/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/vips725/LEETCODE/tree/master/0841-keys-and-rooms) |
+| [0934-shortest-bridge](https://github.com/vips725/LEETCODE/tree/master/0934-shortest-bridge) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/vips725/LEETCODE/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [0994-rotting-oranges](https://github.com/vips725/LEETCODE/tree/master/0994-rotting-oranges) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/vips725/LEETCODE/tree/master/1091-shortest-path-in-binary-matrix) |
@@ -346,6 +348,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0778-swim-in-rising-water](https://github.com/vips725/LEETCODE/tree/master/0778-swim-in-rising-water) |
 | [0835-image-overlap](https://github.com/vips725/LEETCODE/tree/master/0835-image-overlap) |
 | [0931-minimum-falling-path-sum](https://github.com/vips725/LEETCODE/tree/master/0931-minimum-falling-path-sum) |
+| [0934-shortest-bridge](https://github.com/vips725/LEETCODE/tree/master/0934-shortest-bridge) |
 | [0994-rotting-oranges](https://github.com/vips725/LEETCODE/tree/master/0994-rotting-oranges) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/vips725/LEETCODE/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1162-as-far-from-land-as-possible](https://github.com/vips725/LEETCODE/tree/master/1162-as-far-from-land-as-possible) |
@@ -513,6 +516,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0802-find-eventual-safe-states](https://github.com/vips725/LEETCODE/tree/master/0802-find-eventual-safe-states) |
 | [0834-sum-of-distances-in-tree](https://github.com/vips725/LEETCODE/tree/master/0834-sum-of-distances-in-tree) |
 | [0841-keys-and-rooms](https://github.com/vips725/LEETCODE/tree/master/0841-keys-and-rooms) |
+| [0934-shortest-bridge](https://github.com/vips725/LEETCODE/tree/master/0934-shortest-bridge) |
 | [1202-smallest-string-with-swaps](https://github.com/vips725/LEETCODE/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/vips725/LEETCODE/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1971-find-if-path-exists-in-graph](https://github.com/vips725/LEETCODE/tree/master/1971-find-if-path-exists-in-graph) |
