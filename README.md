@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [1049-last-stone-weight-ii](https://github.com/vips725/LEETCODE/tree/master/1049-last-stone-weight-ii) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/vips725/LEETCODE/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1162-as-far-from-land-as-possible](https://github.com/vips725/LEETCODE/tree/master/1162-as-far-from-land-as-possible) |
+| [1170-compare-strings-by-frequency-of-the-smallest-character](https://github.com/vips725/LEETCODE/tree/master/1170-compare-strings-by-frequency-of-the-smallest-character) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/vips725/LEETCODE/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1202-smallest-string-with-swaps](https://github.com/vips725/LEETCODE/tree/master/1202-smallest-string-with-swaps) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/vips725/LEETCODE/tree/master/1277-count-square-submatrices-with-all-ones) |
@@ -151,6 +152,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [1092-shortest-common-supersequence](https://github.com/vips725/LEETCODE/tree/master/1092-shortest-common-supersequence) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/vips725/LEETCODE/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1143-longest-common-subsequence](https://github.com/vips725/LEETCODE/tree/master/1143-longest-common-subsequence) |
+| [1170-compare-strings-by-frequency-of-the-smallest-character](https://github.com/vips725/LEETCODE/tree/master/1170-compare-strings-by-frequency-of-the-smallest-character) |
 | [1202-smallest-string-with-swaps](https://github.com/vips725/LEETCODE/tree/master/1202-smallest-string-with-swaps) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/vips725/LEETCODE/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1447-simplified-fractions](https://github.com/vips725/LEETCODE/tree/master/1447-simplified-fractions) |
@@ -196,6 +198,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0904-fruit-into-baskets](https://github.com/vips725/LEETCODE/tree/master/0904-fruit-into-baskets) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/vips725/LEETCODE/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1048-longest-string-chain](https://github.com/vips725/LEETCODE/tree/master/1048-longest-string-chain) |
+| [1170-compare-strings-by-frequency-of-the-smallest-character](https://github.com/vips725/LEETCODE/tree/master/1170-compare-strings-by-frequency-of-the-smallest-character) |
 | [1202-smallest-string-with-swaps](https://github.com/vips725/LEETCODE/tree/master/1202-smallest-string-with-swaps) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/vips725/LEETCODE/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/vips725/LEETCODE/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -245,6 +248,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0875-koko-eating-bananas](https://github.com/vips725/LEETCODE/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/vips725/LEETCODE/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/vips725/LEETCODE/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1170-compare-strings-by-frequency-of-the-smallest-character](https://github.com/vips725/LEETCODE/tree/master/1170-compare-strings-by-frequency-of-the-smallest-character) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/vips725/LEETCODE/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/vips725/LEETCODE/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/vips725/LEETCODE/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
@@ -592,6 +596,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0825-friends-of-appropriate-ages](https://github.com/vips725/LEETCODE/tree/master/0825-friends-of-appropriate-ages) |
 | [0826-most-profit-assigning-work](https://github.com/vips725/LEETCODE/tree/master/0826-most-profit-assigning-work) |
 | [1048-longest-string-chain](https://github.com/vips725/LEETCODE/tree/master/1048-longest-string-chain) |
+| [1170-compare-strings-by-frequency-of-the-smallest-character](https://github.com/vips725/LEETCODE/tree/master/1170-compare-strings-by-frequency-of-the-smallest-character) |
 | [1202-smallest-string-with-swaps](https://github.com/vips725/LEETCODE/tree/master/1202-smallest-string-with-swaps) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/vips725/LEETCODE/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1508-range-sum-of-sorted-subarray-sums](https://github.com/vips725/LEETCODE/tree/master/1508-range-sum-of-sorted-subarray-sums) |
