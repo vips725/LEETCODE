@@ -143,6 +143,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0383-ransom-note](https://github.com/vips725/LEETCODE/tree/master/0383-ransom-note) |
 | [0423-reconstruct-original-digits-from-english](https://github.com/vips725/LEETCODE/tree/master/0423-reconstruct-original-digits-from-english) |
 | [0424-longest-repeating-character-replacement](https://github.com/vips725/LEETCODE/tree/master/0424-longest-repeating-character-replacement) |
+| [0433-minimum-genetic-mutation](https://github.com/vips725/LEETCODE/tree/master/0433-minimum-genetic-mutation) |
 | [0474-ones-and-zeroes](https://github.com/vips725/LEETCODE/tree/master/0474-ones-and-zeroes) |
 | [0516-longest-palindromic-subsequence](https://github.com/vips725/LEETCODE/tree/master/0516-longest-palindromic-subsequence) |
 | [0520-detect-capital](https://github.com/vips725/LEETCODE/tree/master/0520-detect-capital) |
@@ -193,6 +194,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0383-ransom-note](https://github.com/vips725/LEETCODE/tree/master/0383-ransom-note) |
 | [0423-reconstruct-original-digits-from-english](https://github.com/vips725/LEETCODE/tree/master/0423-reconstruct-original-digits-from-english) |
 | [0424-longest-repeating-character-replacement](https://github.com/vips725/LEETCODE/tree/master/0424-longest-repeating-character-replacement) |
+| [0433-minimum-genetic-mutation](https://github.com/vips725/LEETCODE/tree/master/0433-minimum-genetic-mutation) |
 | [0496-next-greater-element-i](https://github.com/vips725/LEETCODE/tree/master/0496-next-greater-element-i) |
 | [0525-contiguous-array](https://github.com/vips725/LEETCODE/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/vips725/LEETCODE/tree/master/0560-subarray-sum-equals-k) |
@@ -280,6 +282,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0210-course-schedule-ii](https://github.com/vips725/LEETCODE/tree/master/0210-course-schedule-ii) |
 | [0279-perfect-squares](https://github.com/vips725/LEETCODE/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/vips725/LEETCODE/tree/master/0322-coin-change) |
+| [0433-minimum-genetic-mutation](https://github.com/vips725/LEETCODE/tree/master/0433-minimum-genetic-mutation) |
 | [0542-01-matrix](https://github.com/vips725/LEETCODE/tree/master/0542-01-matrix) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/vips725/LEETCODE/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0695-max-area-of-island](https://github.com/vips725/LEETCODE/tree/master/0695-max-area-of-island) |
@@ -861,6 +864,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/vips725/LEETCODE/tree/master/0127-word-ladder) |
+| [0433-minimum-genetic-mutation](https://github.com/vips725/LEETCODE/tree/master/0433-minimum-genetic-mutation) |
 | [0773-sliding-puzzle](https://github.com/vips725/LEETCODE/tree/master/0773-sliding-puzzle) |
 ## A* Search
 |  |
