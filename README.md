@@ -137,6 +137,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0087-scramble-string](https://github.com/vips725/LEETCODE/tree/master/0087-scramble-string) |
 | [0091-decode-ways](https://github.com/vips725/LEETCODE/tree/master/0091-decode-ways) |
 | [0115-distinct-subsequences](https://github.com/vips725/LEETCODE/tree/master/0115-distinct-subsequences) |
+| [0127-word-ladder](https://github.com/vips725/LEETCODE/tree/master/0127-word-ladder) |
 | [0151-reverse-words-in-a-string](https://github.com/vips725/LEETCODE/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/vips725/LEETCODE/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/vips725/LEETCODE/tree/master/0383-ransom-note) |
@@ -185,6 +186,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0003-longest-substring-without-repeating-characters](https://github.com/vips725/LEETCODE/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0036-valid-sudoku](https://github.com/vips725/LEETCODE/tree/master/0036-valid-sudoku) |
 | [0076-minimum-window-substring](https://github.com/vips725/LEETCODE/tree/master/0076-minimum-window-substring) |
+| [0127-word-ladder](https://github.com/vips725/LEETCODE/tree/master/0127-word-ladder) |
 | [0242-valid-anagram](https://github.com/vips725/LEETCODE/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/vips725/LEETCODE/tree/master/0347-top-k-frequent-elements) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/vips725/LEETCODE/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -271,6 +273,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | ------- |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/vips725/LEETCODE/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0112-path-sum](https://github.com/vips725/LEETCODE/tree/master/0112-path-sum) |
+| [0127-word-ladder](https://github.com/vips725/LEETCODE/tree/master/0127-word-ladder) |
 | [0130-surrounded-regions](https://github.com/vips725/LEETCODE/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/vips725/LEETCODE/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/vips725/LEETCODE/tree/master/0207-course-schedule) |
@@ -857,6 +860,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 ## Bidirectional Search
 |  |
 | ------- |
+| [0127-word-ladder](https://github.com/vips725/LEETCODE/tree/master/0127-word-ladder) |
 | [0773-sliding-puzzle](https://github.com/vips725/LEETCODE/tree/master/0773-sliding-puzzle) |
 ## A* Search
 |  |
