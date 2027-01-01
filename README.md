@@ -131,6 +131,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | [0003-longest-substring-without-repeating-characters](https://github.com/vips725/LEETCODE/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/vips725/LEETCODE/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/vips725/LEETCODE/tree/master/0006-zigzag-conversion) |
+| [0030-substring-with-concatenation-of-all-words](https://github.com/vips725/LEETCODE/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0038-count-and-say](https://github.com/vips725/LEETCODE/tree/master/0038-count-and-say) |
 | [0072-edit-distance](https://github.com/vips725/LEETCODE/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/vips725/LEETCODE/tree/master/0076-minimum-window-substring) |
@@ -186,6 +187,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 | ------- |
 | [0001-two-sum](https://github.com/vips725/LEETCODE/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/vips725/LEETCODE/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0030-substring-with-concatenation-of-all-words](https://github.com/vips725/LEETCODE/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0036-valid-sudoku](https://github.com/vips725/LEETCODE/tree/master/0036-valid-sudoku) |
 | [0076-minimum-window-substring](https://github.com/vips725/LEETCODE/tree/master/0076-minimum-window-substring) |
 | [0127-word-ladder](https://github.com/vips725/LEETCODE/tree/master/0127-word-ladder) |
@@ -227,6 +229,7 @@ A collection of LeetCode questions to ace the coding interviews[Amazon, job prep
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/vips725/LEETCODE/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0030-substring-with-concatenation-of-all-words](https://github.com/vips725/LEETCODE/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0076-minimum-window-substring](https://github.com/vips725/LEETCODE/tree/master/0076-minimum-window-substring) |
 | [0187-repeated-dna-sequences](https://github.com/vips725/LEETCODE/tree/master/0187-repeated-dna-sequences) |
 | [0424-longest-repeating-character-replacement](https://github.com/vips725/LEETCODE/tree/master/0424-longest-repeating-character-replacement) |
